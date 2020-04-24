@@ -1,4 +1,4 @@
-Welcome to the FLAME-COVID wiki!
+Welcome to the FLAME-COVID Wiki!
 
 This is where we collect links to resources, information, and collective knowledge.
 
