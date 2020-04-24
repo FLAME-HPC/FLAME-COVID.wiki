@@ -8,13 +8,23 @@ You can see it as a central registry, like an index, for our distributed informa
 
 ## Links to online resources
 
+[Wiki](https://github.com/FLAME-HPC/FLAME-COVID/wiki)
+
 [Slack](flame.covid-slack.com)
 
 [Trello board](https://trello.com/b/UGbRofx3/general-board): Tool for Kanban task boards.
 
 [Google docs folder](https://drive.google.com/drive/folders/1drdqJ9aBRXiHpWEit9SygnQlDlnykI6w)
 
-## Background
+## Code repositories
+
+[GitHub FLAME-COVID](www.github.com/FLAME-HPC/FLAME-COVID)
+
+[GitHub Eurace@ECB-IMF](www.github.com/svdhoog/Eurace_ECB_IMF)
+
+[GitHub PANDEMACE](www.github.com/FLAME-HPC/PANDEMACE)
+
+## Why: Reason for FLAME-COVID to exist
 
 [RAMP Website](https://epcced.github.io/ramp/)
 
