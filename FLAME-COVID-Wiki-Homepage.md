@@ -20,7 +20,7 @@ You can see it as a central registry, like an index, for our distributed informa
 
 [GitHub FLAME-COVID](https://www.github.com/FLAME-HPC/FLAME-COVID)
 
-[GitHub Eurace@ECB-IMF](https://www.github.com/svdhoog/EURACE_ECB_IMF)
+[GitHub EURACE@ECB-IMF](https://www.github.com/svdhoog/EURACE_ECB_IMF)
 
 [GitHub PANDEMACE](https://www.github.com/FLAME-HPC/PANDEMACE)
 
