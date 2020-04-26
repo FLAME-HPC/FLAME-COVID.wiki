@@ -18,11 +18,11 @@ You can see it as a central registry, like an index, for our distributed informa
 
 ## Code repositories
 
-[GitHub FLAME-COVID](www.github.com/FLAME-HPC/FLAME-COVID)
+[GitHub FLAME-COVID](https://www.github.com/FLAME-HPC/FLAME-COVID)
 
-[GitHub Eurace@ECB-IMF](www.github.com/svdhoog/Eurace_ECB_IMF)
+[GitHub Eurace@ECB-IMF](https://www.github.com/svdhoog/EURACE_ECB_IMF)
 
-[GitHub PANDEMACE](www.github.com/FLAME-HPC/PANDEMACE)
+[GitHub PANDEMACE](https://www.github.com/FLAME-HPC/PANDEMACE)
 
 ## Why: Reason for FLAME-COVID to exist
 
